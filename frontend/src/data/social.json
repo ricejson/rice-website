@@ -1,0 +1,48 @@
+[
+  {
+    "username": "米饭好好吃.",
+    "platform": "CSDN",
+    "description": "平平无奇的coding小菜鸡",
+    "stats": [
+      { "label": "followers", "value": 993, "formattedValue": "993" },
+      { "label": "articles", "value": 95, "formattedValue": "95" },
+      { "label": "visits", "value": 123010, "formattedValue": "123,010" }
+    ],
+    "url": "https://blog.csdn.net/weixin_62533201?type=blog",
+    "color": "#FC5531"
+  },
+  {
+    "username": "米饭好好吃.",
+    "platform": "抖音",
+    "description": "💻 某不知名程序猿 ➡️ TMD公司打工人",
+    "stats": [
+      { "label": "followers", "value": 83, "formattedValue": "83" },
+      { "label": "likes", "value": 1812, "formattedValue": "1,812" }
+    ],
+    "url": "https://v.douyin.com/1KjKVLmW3EQ",
+    "color": "#FFFFFF"
+  },
+  {
+    "username": "十七.",
+    "platform": "小红书",
+    "description": "小红书号：995986051 · 22岁",
+    "stats": [
+      { "label": "following", "value": 63, "formattedValue": "63" },
+      { "label": "followers", "value": 1, "formattedValue": "1" },
+      { "label": "likes", "value": 0, "formattedValue": "0" }
+    ],
+    "url": "https://www.xiaohongshu.com/user/profile/5ccc23690000000011006bcf",
+    "color": "#FF2442"
+  },
+  {
+    "username": "米饭好好吃plus",
+    "platform": "Bilibili",
+    "description": "哔哩哔哩个人空间",
+    "stats": [
+      { "label": "following", "value": 62, "formattedValue": "62" },
+      { "label": "followers", "value": 4, "formattedValue": "4" }
+    ],
+    "url": "https://space.bilibili.com/1135745726",
+    "color": "#FB7299"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "codeywang",
+  "avatarUrl": "/images/avatar.jpg",
+  "identityTags": [
+    { "label": "Influencer", "sectionId": "influencer" },
+    { "label": "Software Engineering", "sectionId": "code" },
+    { "label": "Book Lover", "sectionId": "books" },
+    { "label": "Music Lover", "sectionId": "music" }
+  ],
+  "bio": "I am an influencer, Software Engineering, Music Lover and Book Lover."
+}

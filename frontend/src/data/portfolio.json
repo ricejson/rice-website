@@ -1,0 +1,53 @@
+[
+  {
+    "id": "game-1",
+    "title": "Project Nebula",
+    "category": "game",
+    "thumbnailUrl": "/images/game-nebula.jpg",
+    "description": "A space exploration game built with Unity",
+    "url": "https://store.steampowered.com/app/example",
+    "tags": ["Unity", "C#", "3D"]
+  },
+  {
+    "id": "game-2",
+    "title": "Pixel Dungeon",
+    "category": "game",
+    "thumbnailUrl": "/images/game-pixel.jpg",
+    "description": "Roguelike dungeon crawler",
+    "url": "https://samuelqzq.itch.io/pixel-dungeon",
+    "tags": ["Godot", "GDScript", "2D"]
+  },
+  {
+    "id": "game-3",
+    "title": "Game Jam 2024",
+    "category": "game",
+    "thumbnailUrl": "/images/game-jam.jpg",
+    "description": "48-hour game jam entry — theme: 'Connections'",
+    "url": "https://itch.io/jam/example",
+    "tags": ["GameJam", "Web"]
+  },
+  {
+    "id": "video-1",
+    "title": "How Chromium Rendering Works",
+    "category": "video",
+    "thumbnailUrl": "/images/video-chromium.jpg",
+    "description": "Deep dive into Chromium's rendering pipeline",
+    "url": "https://www.bilibili.com/video/example1"
+  },
+  {
+    "id": "video-2",
+    "title": "Rust for Game Development",
+    "category": "video",
+    "thumbnailUrl": "/images/video-rust.jpg",
+    "description": "Exploring Rust game engines in 2024",
+    "url": "https://www.bilibili.com/video/example2"
+  },
+  {
+    "id": "music-1",
+    "title": "III - Athletics",
+    "category": "music",
+    "thumbnailUrl": "/images/music-midnight.jpg",
+    "description": "Post-rock",
+    "url": "https://music.163.com/#/song?id=3947467"
+  }
+]

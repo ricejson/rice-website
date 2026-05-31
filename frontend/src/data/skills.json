@@ -1,0 +1,13 @@
+[
+  { "name": "Golang", "level": 8 },
+  { "name": "Java", "level": 7 },
+  { "name": "TypeScript", "level": 5 },
+  { "name": "JavaScript", "level": 5 },
+  { "name": "Python", "level": 6 },
+  { "name": "React", "level": 5 },
+  { "name": "Docker", "level": 5 },
+  { "name": "Git", "level": 6 },
+  { "name": "MySQL", "level": 6 },
+  { "name": "Redis", "level": 7 },
+  { "name": "Kafka", "level": 6 }
+]

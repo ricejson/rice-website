@@ -1,0 +1,26 @@
+{
+  "languages": {
+    "genres": [
+      { "name": "Golang", "value": 80 },
+      { "name": "Java", "value": 70 },
+      { "name": "TypeScript", "value": 50 },
+      { "name": "JavaScript", "value": 50 },
+      { "name": "Python", "value": 60 }
+    ]
+  },
+  "tools": {
+    "genres": [
+      { "name": "React", "value": 50 },
+      { "name": "Docker", "value": 50 },
+      { "name": "Git", "value": 60 },
+      { "name": "MySQL", "value": 60 },
+      { "name": "Redis", "value": 70 },
+      { "name": "Kafka", "value": 60 }
+    ]
+  },
+  "books": {
+    "count": 203,
+    "wantToRead": 0,
+    "description": ""
+  }
+}

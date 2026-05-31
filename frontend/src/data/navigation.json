@@ -1,0 +1,16 @@
+{
+  "navItems": [
+    { "id": "influencer", "label": "[Influencer]", "href": "#influencer", "isExternal": false },
+    { "id": "code", "label": "[Code]", "href": "#code", "isExternal": false },
+    { "id": "statistics", "label": "[Statistics]", "href": "#statistics", "isExternal": false },
+    { "id": "experience", "label": "[Experience]", "href": "#experience", "isExternal": false },
+    { "id": "books", "label": "[Books]", "href": "#books", "isExternal": false },
+    { "id": "music", "label": "[Music]", "href": "#music", "isExternal": false }
+  ],
+  "socialIcons": [
+    { "platform": "GitHub", "icon": "github", "url": "https://github.com/ricejson" },
+    { "platform": "Bilibili", "icon": "video", "url": "https://space.bilibili.com/1135745726?spm_id_from=333.937.0.0" },
+    { "platform": "CSDN", "icon": "bookmark", "url": "https://blog.csdn.net/weixin_62533201?type=blog" },
+    { "platform": "Douyin", "icon": "camera", "url": "https://v.douyin.com/1KjKVLmW3EQ" }
+  ]
+}
