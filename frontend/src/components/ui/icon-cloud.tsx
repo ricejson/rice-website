@@ -46,7 +46,7 @@ export function IconCloud({ icons, images }: IconCloudProps) {
   // Create offscreen canvases for each icon/image
   useEffect(() => {
     const items = icons || images || [];
-    iconCanvasesRef.current = items.map((_, index) => {
+    iconCanvasesRef.current = items.map(() => {
       const offscreen = document.createElement("canvas");
       offscreen.width = 40;
       offscreen.height = 40;
@@ -220,10 +220,11 @@ export function IconCloud({ icons, images }: IconCloudProps) {
       const x = e.clientX - rect.left;
       const y = e.clientY - rect.top;
 
-      let closestIcon: Icon | null = null;
+      let closestIndex = -1;
       let minDistance = Infinity;
 
-      iconPositions.forEach((icon) => {
+      for (let i = 0; i < iconPositions.length; i++) {
+        const icon = iconPositions[i];
         const cosX = Math.cos(rotationRef.current.x);
         const sinX = Math.sin(rotationRef.current.x);
         const cosY = Math.cos(rotationRef.current.y);
@@ -243,15 +244,16 @@ export function IconCloud({ icons, images }: IconCloudProps) {
         );
         if (distance < minDistance) {
           minDistance = distance;
-          closestIcon = icon;
+          closestIndex = i;
         }
-      });
+      }
 
-      if (closestIcon && minDistance < 30) {
-        const targetRotY = -Math.atan2(closestIcon.x, closestIcon.z);
+      if (closestIndex >= 0 && minDistance < 30) {
+        const icon = iconPositions[closestIndex];
+        const targetRotY = -Math.atan2(icon.x, icon.z);
         const targetRotX = -Math.atan2(
-          closestIcon.y,
-          Math.sqrt(closestIcon.x ** 2 + closestIcon.z ** 2),
+          icon.y,
+          Math.sqrt(icon.x ** 2 + icon.z ** 2),
         );
 
         setTargetRotation({
